@@ -16,9 +16,9 @@ I made a list of the defined accounts in Task 2, and created two new lists that 
 ## Task 4 - DisplayTickets functions
 I specified Ticket record and generated list data to iterate through that list and display information on each ticket. I defined a print function TicketPrint that writes the seat number and name of the customer out. I then pass this list to another function DisplayTickets that iterates through a specified list. I then passed the tickets list to the DisplayTickets function to call it.
 
-   I created a BookSeat function that requests the name of a customer and their seat number. It will assign these values to the attributes of a new record which I called newTicket. Since the data is mutable and the function is called again, it is possible to reassign a seat to a new customer in this way. 
+I created a BookSeat function that requests the name of a customer and their seat number. It will assign these values to the attributes of a new record which I called newTicket. Since the data is mutable and the function is called again, it is possible to reassign a seat to a new customer in this way. 
    
-   I created two threads that can both access the BookSeat function. The data is locked with a reference value being evaluated each time the function is run so data can not be overwritten between threads. The current thread is put to sleep for 15 seconds to delay its execution, allowing the system to adjust resource usage.
+I created two threads that can both access the BookSeat function. The data is locked with a reference value being evaluated each time the function is run so data can not be overwritten between threads. The current thread is put to sleep for 15 seconds to delay its execution, allowing the system to adjust resource usage.
 
 ![Task 4 part 1](https://github.com/ArbaazPatwari/CO561-Functional-Programming-2023/blob/master/Tests/task_4_p1.png)
 
