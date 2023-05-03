@@ -25,5 +25,6 @@ I created two threads that can both access the BookSeat function. The data is lo
 ![Task 4 part 2](https://github.com/ArbaazPatwari/CO561-Functional-Programming-2023/blob/master/Tests/task_4_p2.png)
 
 ## Screenshot
+Screenshot of the code running in the console.
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO561-Functional-Programming-2023/blob/master/Tests/tasks_running.png)
